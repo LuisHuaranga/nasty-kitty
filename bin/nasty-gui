@@ -1,0 +1,3 @@
+#!/bin/bash
+# Lanza el editor Nasty (GTK 4, viene con GNOME).
+exec python3 ~/.config/nasty/nasty-gui.py "$@"
